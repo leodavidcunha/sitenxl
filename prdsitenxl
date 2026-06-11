@@ -1,0 +1,1123 @@
+# PRD — Site Institucional NXL AI First OS
+**Versão 1.0 | Produto: Site Público de Aquisição e Movimento**
+
+---
+
+## 1. VISÃO GERAL DO DOCUMENTO
+
+### 1.1 Propósito
+
+Este PRD define a arquitetura narrativa, estrutura de seções, requisitos funcionais e diretrizes de copywriting para o site público do **NXL AI First OS** — a plataforma que transforma empresas em organizações AI First.
+
+O site não é apenas um canal de aquisição. É a **materialização do movimento**. Cada seção deve funcionar como um capítulo de uma história que começa no mundo que o visitante já conhece, aprofunda a ferida que ele sente mas não nomeia, oferece o reframe que muda sua percepção e entrega a resolução que o convida a agir.
+
+### 1.2 Audiência-Alvo
+
+| Perfil | Contexto | Dor Principal |
+|---|---|---|
+| **Autônomo / Profissional Liberal** | Médico, advogado, consultor, coach, contador | Competindo com concorrentes mais baratos e tecnológicos sem saber por onde começar com IA |
+| **Empreendedor de Primeiro Negócio** | 0 a 10 funcionários, produto/serviço próprio | Preso na operação, sem tempo, sem sistema, sem escala |
+| **Empresário de PME** | 10 a 200 funcionários, empresa estabelecida | Vê a IA na mídia todo dia mas não sabe o que implementar primeiro sem desperdiçar dinheiro |
+| **Gestor / Executivo Não-Técnico** | Liderança em empresa maior | Pressão do mercado para "fazer IA" mas sem estrutura para executar |
+
+**O que unifica esses perfis:** Todos sentem que estão ficando para trás. Nenhum deles sabe o que fazer primeiro. Todos já tentaram ferramentas e ficaram no meio do caminho.
+
+### 1.3 Objetivos do Site
+
+**Primário:** Converter visitantes em cadastros/trials do NXL AI First OS.
+
+**Secundários:**
+- Instalar a crença de que "IA para negócio real" exige um sistema, não um chatbot.
+- Criar identificação com o movimento AI First como identidade profissional.
+- Posicionar o NXL como o único OS construído para a jornada completa — não só para uma ferramenta.
+- Gerar demanda orgânica via movimento (não só via performance).
+
+### 1.4 Métricas de Sucesso
+
+| Métrica | Meta |
+|---|---|
+| Taxa de conversão (visita → cadastro) | ≥ 4,5% |
+| Tempo médio na página | ≥ 3min 30s |
+| Scroll depth (seção de manifesto) | ≥ 65% |
+| Compartilhamentos orgânicos | Rastreados via UTM |
+| NPS da página (feedback rápido) | ≥ 60 |
+
+---
+
+## 2. FRAMEWORK NARRATIVO — KISHOTENKETSU APLICADO
+
+O Kishotenketsu é uma estrutura narrativa japonesa de quatro movimentos que opera sem antagonismo direto: ela cria tensão por **contraste** e resolve por **síntese**, não por conflito. Para um produto como o NXL, isso é ideal — o inimigo não é uma empresa ou pessoa, é um **modelo mental desatualizado**.
+
+### 2.1 Os Quatro Movimentos do Site
+
+```
+KI (起) — Introdução
+"O mundo como o visitante o conhece."
+→ Validar a realidade atual sem julgamento.
+   Nomear o momento histórico. Criar reconhecimento.
+
+SHO (承) — Desenvolvimento
+"Aprofundar a realidade. Revelar o que está debaixo."
+→ Expor a dor latente. Mostrar por que as soluções
+   que eles já tentaram não resolvem. Criar desconforto produtivo.
+
+TEN (転) — Virada / Twist
+"Apresentar uma perspectiva que eles não esperavam."
+→ O reframe central: não é sobre USAR IA.
+   É sobre SE TORNAR uma empresa que opera com IA.
+   Essa distinção muda tudo.
+
+KETSU (結) — Resolução
+"A chegada da solução como consequência natural da virada."
+→ O NXL como o sistema operacional desta transformação.
+   Não um produto. Um sistema. Uma jornada. Um movimento.
+```
+
+### 2.2 Técnicas de Marketing Ideológico
+
+O site utiliza as seguintes técnicas de marketing ideológico de forma integrada à narrativa:
+
+**Nomeação do Inimigo Intelectual**
+O inimigo não é uma empresa. É o "modelo fragmentado" — a ilusão de que assinar ferramentas avulsas de IA equivale a se transformar.
+
+**Linguagem Proprietária**
+Termos como "AI First", "Nexialista", "Sistema Operacional para IA" e "Jornada de Maturidade" criam um vocabulário próprio que diferencia quem está dentro do movimento de quem está fora.
+
+**Identidade de Tribo**
+O visitante não é apenas um cliente. É alguém que está escolhendo um lado: o do futuro ou o do passado. A linguagem do site convida essa identificação sem ser agressiva.
+
+**Manifesto como Âncora Moral**
+O manifesto funciona como a declaração de valores do movimento. Ele não vende — ele recruta. Quem concorda, entra. Quem não concorda, saiu de qualquer forma.
+
+**Elevação do Leitor**
+O copywriting trata o visitante como alguém inteligente que ainda não tinha as informações certas, não como alguém ignorante. Isso cria vínculo e reduz resistência.
+
+**Prova Sistêmica, não só Testemunhal**
+A prova não é só "olha o que o fulano conseguiu". É a demonstração de que o sistema funciona — por design, por método, por arquitetura. Isso eleva a confiança para além do testemunho individual.
+
+---
+
+## 3. ARQUITETURA DO SITE — VISÃO MACRO
+
+```
+/ → Página Principal (Long-scroll, narrativa completa)
+/manifesto → Manifesto AI First (conteúdo expandido, compartilhável)
+/agentes → Apresentação do Squad de Agentes
+/jornada → A Jornada AI First (como funciona o processo)
+/casos → Casos de Uso por Perfil
+/planos → Planos e Preços
+/sobre → Sobre o Movimento e a NXL
+/blog → Conteúdo educacional do movimento
+/entrar → Login / Acesso à Plataforma
+/comecar → Cadastro / Início da Jornada (CTA principal)
+```
+
+**Princípio de Navegação:** O menu não deve parecer um menu de SaaS. Deve parecer a bússola de um movimento. As seções são capítulos, não abas.
+
+---
+
+## 4. PÁGINA PRINCIPAL — ESTRUTURA DETALHADA
+
+A página principal é o site. Ela conta a história completa em scroll contínuo. Cada seção tem função narrativa, função de marketing e função de design — documentadas separadamente abaixo.
+
+---
+
+### SEÇÃO 0 — BARRA DE NAVEGAÇÃO
+
+**Função:** Ancoragem de identidade + acesso rápido.
+
+**Elementos:**
+- Logo NXL (esquerda) — símbolo + wordmark
+- Links centrais: `O Movimento` / `Os Agentes` / `A Jornada` / `Planos`
+- Direita: botão secundário `Entrar` + botão primário `Começar Agora`
+
+**Comportamento:**
+- Transparente sobre o hero, sólida ao scroll.
+- Em mobile: hamburguer com menu lateral full-height.
+- Sticky sem ser invasiva.
+
+**Copy:**
+- Nenhuma copy nas tags de navegação além das listadas. Sem jargão técnico.
+
+---
+
+### SEÇÃO 1 — HERO (KI — INTRODUÇÃO)
+
+**Narrativa:** O primeiro contato. O visitante precisa sentir em 5 segundos que esta página foi feita para ele. Não para um engenheiro. Não para uma startup de São Paulo. Para alguém como ele.
+
+**Objetivo:** Criar reconhecimento imediato + instalar curiosidade + reter o scroll.
+
+**Layout:** Full-screen. Fundo escuro (quase preto) com elemento visual generativo — uma rede de nós conectados em movimento lento, representando o conceito de "sistema operacional vivo".
+
+**Copy Principal:**
+```
+HEADLINE:
+"Sua empresa vai usar IA.
+A questão é se vai ser você ou seu concorrente primeiro."
+
+SUBHEADLINE:
+"O NXL AI First OS é o sistema operacional para empresas que
+querem transformar IA em vantagem real — não em mais uma ferramenta
+que ninguém usa depois do primeiro mês."
+
+CTA PRIMÁRIO:
+[Começar Minha Jornada AI First →]
+
+CTA SECUNDÁRIO:
+[Ver como funciona ↓]
+
+ELEMENTO DE PROVA SOCIAL (abaixo dos CTAs):
+"Mais de [X] empresas já iniciaram a jornada AI First com o NXL"
+```
+
+**Microdetalhes de Design:**
+- A headline tem quebra de linha intencional: a segunda linha ("A questão é se vai ser você") começa menor e termina mais pesada.
+- O CTA primário tem gradiente NXL (âmbar/dourado → laranja vivo), remetendo à cor da identidade.
+- A rede de nós em movimento pode ter nomes de agentes (Nexus, Paula, Julia, Rafael) como labels nos nós — easter egg para quem parar na tela.
+
+**Requisito de Acessibilidade:** Toda animação deve respeitar `prefers-reduced-motion`. Versão estática idêntica em composição.
+
+---
+
+### SEÇÃO 2 — O MOMENTO HISTÓRICO (KI — continuação)
+
+**Narrativa:** Antes de falar do produto, o site valida a percepção do visitante sobre o que está acontecendo no mundo. Ele já sente isso. Queremos dar nome ao que ele sente.
+
+**Objetivo:** Criar contexto compartilhado. Posicionar o NXL dentro de um movimento maior que si mesmo.
+
+**Layout:** Dois blocos. Esquerda: texto. Direita: dado visual / linha do tempo de adoção de IA.
+
+**Copy:**
+```
+EYEBROW (pequeno, acima do título):
+"O que está acontecendo agora"
+
+TÍTULO:
+"Estamos no momento mais importante
+da história das empresas desde a internet."
+
+CORPO:
+Em 2024, empresas que integraram IA nos seus processos
+cresceram 2,3x mais rápido do que as que não integraram.
+Em 2025, essa diferença dobrou.
+
+Não é sobre tecnologia. É sobre quem vai ter vantagem
+operacional, de custo e de inteligência nos próximos anos.
+
+E o problema não é falta de ferramentas de IA.
+O problema é que a maioria das empresas está
+usando IA errado — como camada decorativa,
+não como sistema operacional.
+
+ELEMENTO VISUAL (linha do tempo simplificada):
+2020: "Vou testar o ChatGPT"
+2022: "Vamos assinar mais umas ferramentas"
+2024: "Por que meus concorrentes crescem mais rápido?"
+2026: → [BIFURCAÇÃO: AI First vs. AI Opcional]
+```
+
+**Nota de Tom:** Este bloco deve soar como uma análise estratégica honesta, não como pressão de vendas. O visitante deve pensar "isso faz sentido", não "estão tentando me vender algo".
+
+---
+
+### SEÇÃO 3 — A DOR LATENTE (SHO — DESENVOLVIMENTO)
+
+**Narrativa:** Esta é a seção mais delicada do site. A dor latente não é "não tenho IA". A dor latente é mais profunda: "Sinto que estou ficando para trás e não sei o que fazer primeiro sem desperdiçar tempo e dinheiro."
+
+**Objetivo:** Nomear a dor com precisão cirúrgica. Fazer o visitante sentir "é exatamente isso". Criar urgência sem manipulação.
+
+**Layout:** Fundo neutro claro. Cards de dor em grid 2x3 com ícones minimalistas e copy curto + descritivo.
+
+**Eyebrow:** "Você provavelmente já sentiu isso"
+
+**Título:** "A maioria das empresas não tem problema de ferramentas. Tem problema de sistema."
+
+**Cards de Dor:**
+
+```
+[Card 1] — O Caos das Ferramentas
+"Já assinou 3, 4, talvez 5 ferramentas de IA.
+Usou cada uma por 2 semanas.
+Depois voltou para o WhatsApp e o Excel."
+→ Ícone: grades sobrepostas/caos
+
+[Card 2] — A Pressão sem Direção
+"Todo dia aparece uma nova IA 'que vai mudar tudo'.
+Você lê, testa, fica confuso.
+Volta para a operação porque não tem tempo
+para descobrir o que realmente importa."
+→ Ícone: seta circular
+
+[Card 3] — A Automação que Não Escala
+"Você até conseguiu automatizar uma coisa ou outra.
+Mas são ilhas. Não conversam entre si.
+E quando alguém sai da empresa, o conhecimento some."
+→ Ícone: ilhas desconectadas
+
+[Card 4] — O Medo de Errar o Investimento
+"Já viu empresa gastar R$ 50 mil em 'transformação digital'
+e não ver resultado nenhum.
+Não quer ser a próxima. Mas também não quer ficar parado."
+→ Ícone: moeda com interrogação
+
+[Card 5] — O Time que Não Adota
+"Você implementa, treina.
+Na primeira semana, todos usam.
+No segundo mês, voltaram ao jeito antigo."
+→ Ícone: pessoa com resistência
+
+[Card 6] — A Solidão da Decisão
+"Não tem ninguém na sua empresa que entenda tanto de negócio
+quanto de IA para te ajudar a decidir o que implementar.
+E consultores cobram caro para dizer o óbvio."
+→ Ícone: pessoa sozinha em bifurcação
+```
+
+**Parágrafo de Fechamento da Seção:**
+```
+"Essas não são falhas suas.
+São falhas do modelo.
+Ferramentas de IA foram construídas para técnicos.
+Não para quem precisa fazer uma empresa funcionar."
+```
+
+---
+
+### SEÇÃO 4 — AS FALSAS SOLUÇÕES (SHO — aprofundamento)
+
+**Narrativa:** Antes do reframe, o site precisa "queimar" as alternativas que o visitante já considerou ou está considerando. Isso elimina objeções antes que elas apareçam.
+
+**Objetivo:** Desconstruir as soluções parciais. Criar necessidade do modelo completo.
+
+**Layout:** Três colunas comparativas com estética de "descarte" — visualmente distintas da linguagem de marca NXL, como se fossem "o velho mundo".
+
+**Título:** "Por que as soluções que você já tentou não chegam lá"
+
+**Colunas:**
+
+```
+[Coluna 1] — ChatGPT / Ferramentas Genéricas
+"Poderoso. Mas genérico.
+Não conhece seu negócio, seus processos,
+sua equipe, sua maturidade.
+Você passa mais tempo tentando fazer
+funcionar do que colhendo resultado."
+
+[Coluna 2] — Consultoria Tradicional
+"Cara. Demorada. Entrega um relatório.
+E você fica sozinho para executar.
+O diagnóstico é bom — mas o sistema
+de execução nunca vem junto."
+
+[Coluna 3] — Cursos e Treinamentos
+"Você aprende. Fica animado.
+Chega na segunda-feira e não sabe
+o que implementar primeiro.
+O conhecimento fica na cabeça,
+não vira operação."
+```
+
+**Fechamento da Seção:**
+```
+"O problema não é falta de conteúdo, de ferramentas ou de intenção.
+É falta de um sistema que conecte tudo isso
+à realidade do seu negócio — e te acompanhe enquanto executa."
+```
+
+---
+
+### SEÇÃO 5 — O MANIFESTO / A VIRADA (TEN — TWIST)
+
+**Narrativa:** Este é o coração do site. A seção que diferencia um landing page qualquer de uma página de movimento. O Manifesto não é uma lista de promessas. É uma declaração de crença. O visitante que concorda com este manifesto já decidiu, antes mesmo de ver o produto.
+
+**Objetivo:** Instalar a crença central. Criar identificação de tribo. Separar quem está pronto de quem não está (e isso é intencional).
+
+**Layout:** Full-width. Fundo escuro com textura sutil. Tipografia grande, quase editorial. Pode ter divisórias visuals entre cada parágrafo do manifesto — como versículos.
+
+**Eyebrow:** "O Manifesto AI First"
+
+**Título:** "Acreditamos que toda empresa — independente do tamanho, do setor ou da região — merece operar no nível das melhores do mundo."
+
+**Corpo do Manifesto:**
+```
+Acreditamos que IA não é privilégio de quem tem departamento de TI.
+É o sistema nervoso do negócio que vai sobreviver aos próximos dez anos.
+
+Acreditamos que ferramenta sem processo é desperdício.
+Processo sem dados é intuição disfarçada de gestão.
+E gestão sem IA, nos próximos anos, será simplesmente desvantagem competitiva.
+
+Acreditamos que o problema nunca foi falta de tecnologia.
+Foi falta de um sistema que coloque a tecnologia certa
+no momento certo, com o agente certo, para o objetivo certo.
+
+Acreditamos que empreendedores do Norte, do Nordeste,
+de cidades que não aparecem nos rankings de inovação,
+têm tanto direito — e tanto potencial —
+de operar como empresas AI First
+quanto qualquer startup do Vale do Silício.
+
+Acreditamos que a transformação não começa com ferramentas.
+Começa com um diagnóstico honesto,
+continua com um plano real,
+e se sustenta com execução acompanhada.
+
+Por isso construímos o NXL AI First OS.
+Não como mais um produto de IA.
+Como o sistema operacional desta jornada.
+```
+
+**Elemento Final do Manifesto:**
+```
+[Fazer parte do Movimento →]
+```
+
+**Nota de Design:** Este bloco merece seu próprio "ritmo". Cada linha deve respirar. Nada de listas ou bullets aqui. É prosa. É declaração. É o único lugar do site onde a velocidade de leitura é intencionalmente reduzida.
+
+---
+
+### SEÇÃO 6 — O REFRAME CENTRAL (TEN — continuação)
+
+**Narrativa:** Depois do manifesto, o site articula o insight central que justifica a existência do produto. Este é o "ten" — a virada inesperada que reorganiza como o visitante vê o problema.
+
+**Objetivo:** Instalar a distinção "Usar IA" vs. "Ser AI First". Esta distinção é o ativo conceitual mais importante do NXL.
+
+**Layout:** Dois estados visuais em contraste: esquerda escura (o velho modelo), direita iluminada (AI First). Pode ser implementado como slider interativo ou como split-screen estático.
+
+**Título:** "Tem uma diferença entre empresas que usam IA e empresas que são AI First."
+
+**Copy:**
+```
+COLUNA ESQUERDA — "Empresa que Usa IA"
+(visual: fragmentado, desconexo)
+
+✗ Assina ferramentas. Não tem sistema.
+✗ Cada área faz uma coisa diferente.
+✗ Dados em lugares diferentes que não conversam.
+✗ A IA depende da curiosidade de um funcionário.
+✗ Quando o entusiasta sai, a IA para.
+✗ Custo cresce. Resultado não.
+
+
+COLUNA DIREITA — "Empresa AI First"
+(visual: conectado, orgânico, vivo)
+
+✓ Opera com agentes especializados por função.
+✓ Tem um diagnóstico claro do seu estágio atual.
+✓ Segue um plano 30/60/90 calibrado para sua realidade.
+✓ A IA está no processo, não na cabeça de uma pessoa.
+✓ Mede resultado em tempo real.
+✓ Cresce porque o sistema cresce junto.
+```
+
+**Fechamento:**
+```
+"Você não precisa entender de IA para se tornar AI First.
+Você precisa de um sistema que entenda do seu negócio."
+```
+
+---
+
+### SEÇÃO 7 — O QUE É O NXL AI FIRST OS (KETSU — RESOLUÇÃO)
+
+**Narrativa:** A resolução chega naturalmente aqui. Depois de entender o problema e o reframe, o visitante está pronto para ouvir o produto. Mas a apresentação não pode soar como pitch. Deve soar como a consequência lógica de tudo que foi dito antes.
+
+**Objetivo:** Apresentar o produto com clareza e profundidade. Sem jargão técnico. Com foco em resultados e na experiência do usuário.
+
+**Layout:** Descrição curta + diagrama de fluxo simplificado (não técnico) + três pilares do produto.
+
+**Eyebrow:** "A Solução"
+
+**Título:** "O NXL AI First OS é o sistema operacional para a sua jornada de transformação em IA."
+
+**Copy de Apresentação:**
+```
+"Não é um chatbot. Não é um treinamento. Não é uma consultoria.
+
+É um sistema que começa entendendo onde você está,
+define para onde você precisa ir,
+e ativa os agentes certos para chegar lá —
+com você acompanhando cada passo."
+```
+
+**Os Três Pilares (apresentação visual em cards expandíveis):**
+
+```
+[PILAR 1] — Diagnóstico e Direção
+Ícone: bússola
+
+"Antes de implementar qualquer coisa, você sabe exatamente:
+onde sua empresa está na maturidade em IA,
+quais são os pontos de maior alavancagem,
+e qual é o plano 30/60/90 calibrado para o seu contexto."
+
+→ Onboarding personalizado
+→ Diagnóstico de maturidade AI First
+→ Plano de jornada gerado automaticamente
+→ Sem achismo. Sem atalho que não funciona.
+
+
+[PILAR 2] — Agentes Especialistas
+Ícone: squad de pessoas conectadas
+
+"Você tem acesso a um time de agentes AI que operam
+como executivos e especialistas do seu negócio:
+
+Nexus (estratégia), Julia (financeiro), Carlos (operações),
+André (marketing), Paula (produto), Rafael (desenvolvimento),
+Bia (experiência), Diego (design), Marina (pessoas).
+
+Cada agente conhece o contexto do seu negócio.
+Cada agente entrega. Cada entrega fica registrada."
+
+→ Agentes com missão, memória e entregáveis
+→ Orquestração multiagente para objetivos complexos
+→ Histórico de todas as execuções
+
+
+[PILAR 3] — Execução e Mensuração
+Ícone: painel de controle em movimento
+
+"Não basta planejar. É preciso executar e medir.
+
+O NXL acompanha cada piloto que você ativa,
+registra os artefatos produzidos,
+e te mostra em tempo real o impacto do que foi feito.
+
+Você sai de 'estou tentando usar IA'
+para 'minha empresa opera com IA' — com números para provar."
+
+→ Dashboard de maturidade e ROI
+→ Pilotos rastreados com métricas reais
+→ Evolução contínua documentada
+```
+
+---
+
+### SEÇÃO 8 — COMO FUNCIONA (FLUXO DA JORNADA)
+
+**Narrativa:** O visitante quer saber "como eu começo e onde isso me leva". Esta seção deve parecer uma trilha, não um funil de vendas.
+
+**Objetivo:** Reduzir ansiedade de implementação. Tornar a jornada tangível e sequencial.
+
+**Layout:** Linha do tempo horizontal em desktop, vertical em mobile. Cada etapa tem número, nome, descrição curta e ícone.
+
+**Título:** "Da primeira vez que você usa o NXL até operar como uma empresa AI First"
+
+**Etapas:**
+
+```
+[ETAPA 1] — Diagnóstico
+"Em 15 minutos, o NXL entende quem você é,
+o que seu negócio faz, qual é seu estágio atual
+e onde estão suas maiores oportunidades.
+Sem formulário genérico. Sem planilha."
+
+[ETAPA 2] — Seu Perfil AI First
+"O sistema gera seu perfil completo:
+maturidade por área, prioridades de implementação,
+bloqueios identificados e contexto para todos os agentes.
+É a base de tudo que vem depois."
+
+[ETAPA 3] — Plano 30/60/90
+"Com base no seu perfil, o NXL sugere um plano
+com ações concretas em três horizontes de tempo.
+Você ajusta, aprova e começa — sem precisar
+descobrir tudo sozinho."
+
+[ETAPA 4] — Ativação dos Agentes
+"Os agentes especialistas entram em operação.
+Você conversa com eles como conversaria com
+um executivo experiente — mas que nunca dorme,
+nunca esquece o contexto e sempre entrega."
+
+[ETAPA 5] — Pilotos e Execução
+"Os primeiros pilotos de IA são ativados.
+O NXL acompanha a execução, registra os artefatos
+e mede o impacto. Você vê o que funciona
+antes de escalar."
+
+[ETAPA 6] — Evolução Contínua
+"Conforme sua empresa executa, o sistema aprende.
+O diagnóstico é atualizado. Novos agentes são ativados.
+O plano evolui. Você não está em transformação —
+você já é AI First."
+```
+
+---
+
+### SEÇÃO 9 — OS AGENTES (APRESENTAÇÃO DO SQUAD)
+
+**Narrativa:** Os agentes são o coração emocional do produto para o público não-técnico. São personagens. Têm identidade. Têm missão. Fazem o produto parecer menos software e mais time.
+
+**Objetivo:** Humanizar a tecnologia. Criar familiaridade e desejo de interagir. Diferençar de "um chatbot genérico".
+
+**Layout:** Grid de cards com foto estilizada (avatar), nome, cargo, especialidade e uma frase-missão. Filtro por área (Negócio / Produto / Execução).
+
+**Título:** "Seu time de especialistas AI First. Disponíveis agora."
+
+**Subtítulo:** "Cada agente tem missão, memória e entregáveis específicos. Não são chatbots. São executores."
+
+**Cards de Agentes (versão site, linguagem não-técnica):**
+
+```
+[Nexus] — Coach Executivo AI First
+"Eu te ajudo a ver com clareza o que importa,
+tomar decisões mais rápidas e construir
+a estratégia que vai de fato para a execução."
+
+[Julia] — CFO Digital
+"Fluxo de caixa, projeções, DRE, KPIs financeiros.
+Eu transformo seus números em decisões."
+
+[Carlos] — COO Digital
+"Processos, automação, OKRs, projetos.
+Eu faço sua operação funcionar sem você
+precisar resolver cada detalhe."
+
+[André] — CMO Digital
+"Growth, marketing, conteúdo, aquisição.
+Eu construo o motor de crescimento da sua empresa."
+
+[Marina] — CHRO Digital
+"Pessoas, cultura, performance, desenvolvimento.
+Eu cuido do ativo mais importante do seu negócio."
+
+[Paula] — Product Manager AI First
+"Discovery, roadmap, pilotos.
+Eu transformo suas ideias em produto real."
+
+[Rafael] — Dev Full Stack
+"Código, arquitetura, APIs, automações técnicas.
+Eu construo o que sua empresa precisa."
+
+[Bia] — Especialista UX/UI
+"Jornadas, usabilidade, pesquisa.
+Eu garanto que a experiência do seu cliente funciona."
+
+[Diego] — Product Designer
+"Design visual, identidade, sistema de design.
+Eu faço parecer tão bom quanto funciona."
+```
+
+**Nota de Design:** Cada card tem um gradiente de borda sutil na cor associada ao agente. Ao hover, o card "acorda" — a frase-missão aparece completa e um botão "Conversar com [Nome]" aparece.
+
+---
+
+### SEÇÃO 10 — STORYTELLING / CASOS DE USO (PROVA SOCIAL NARRATIVA)
+
+**Narrativa:** Ao invés de testimonials genéricos ("amei o produto!"), esta seção conta histórias de transformação por perfil. O visitante deve se ver em uma das histórias.
+
+**Objetivo:** Criar prova social com identificação. Mostrar o antes/depois de forma tangível. Reduzir o distanciamento "isso é para empresas maiores que a minha".
+
+**Layout:** Carrossel de histórias por perfil. Cada história tem: perfil do personagem, situação antes, virada com o NXL, resultado específico.
+
+**Título:** "Empresas reais. Resultados mensuráveis."
+
+**Formato de Cada História:**
+
+```
+[HISTÓRIA 1] — O Consultora Autônoma
+Perfil: Consultora de RH, 8 anos de mercado, sozinha, 12 clientes
+Antes: "Passava 60% do tempo fazendo relatórios manuais.
+        Não sobrava tempo para crescer. Sentia que estava
+        regredindo enquanto o mercado acelerava."
+Virada: "O NXL me ajudou a entender onde eu estava perdendo
+         tempo real. Em 2 semanas, tinha 3 automações funcionando
+         com a Paula e o Rafael."
+Depois: "Reduzi 8 horas semanais de tarefas repetitivas.
+         Adicionei 2 novos clientes sem aumentar meu volume de trabalho."
+
+[HISTÓRIA 2] — O Empresário de PME
+Perfil: Dono de distribuidora, 45 funcionários, Manaus-AM
+Antes: "Sabia que precisava de IA mas não sabia por onde começar.
+        Tentei contratar uma consultoria. Gastei R$30k e recebi
+        um PowerPoint com 80 slides."
+Virada: "O diagnóstico do NXL identificou em minutos que meu
+         maior gargalo era na gestão de pedidos — não no marketing,
+         que era onde eu achava."
+Depois: "Piloto de automação de pedidos ativado em 3 semanas.
+         Erro humano caiu 70%. Time liberado para atendimento."
+
+[HISTÓRIA 3] — O Empreendedor de Primeiro Negócio
+Perfil: Fundador de SaaS, 3 anos de empresa, 6 pessoas
+Antes: "Cada área da empresa usava uma IA diferente.
+        Não conversavam. A gente perdia contexto o tempo todo."
+Virada: "O NXL conectou tudo. Paula virou minha PM. Julia virou
+         minha CFO. Carlos cuida da operação. São o time que
+         eu não podia pagar ainda."
+Depois: "Fechamos a rodada seed apresentando métricas que
+         eu nunca teria sem o NXL. O sistema virou parte do pitch."
+```
+
+---
+
+### SEÇÃO 11 — O MOVIMENTO (IDENTIDADE E CONTEXTO REGIONAL)
+
+**Narrativa:** Esta seção posiciona o NXL além de um produto. É sobre um movimento de democratização de IA para o Brasil real — incluindo explicitamente o Norte e Nordeste, as regiões que raramente se veem em produtos de tecnologia premium.
+
+**Objetivo:** Criar pertencimento. Diferençar por propósito. Resonar especialmente com o público fora dos grandes centros tecnológicos.
+
+**Layout:** Fundo com mapa estilizado do Brasil ou paleta inspirada na Amazônia (verde-profundo, âmbar, terra). Texto editorial.
+
+**Título:** "Construído para o Brasil que trabalha de verdade."
+
+**Copy:**
+```
+"Os grandes hubs de inovação ficam em São Paulo e no Rio.
+Os eventos acontecem em inglês.
+Os casos de sucesso são de startups com dezenas de milhões em capital.
+
+Mas a maior parte dos empresários brasileiros não é assim.
+
+Está em Manaus, em Belém, em Teresina, em Cuiabá.
+Tem equipe pequena. Tem problema real. Tem vontade de crescer.
+E foi exatamente para esse empresário que o NXL foi construído.
+
+Não como simplificação.
+Como equalização.
+
+Porque ser AI First não deveria ser privilégio de quem tem
+investidor, CTO e budget de R$500k para testar.
+
+Deveria ser o padrão de todo negócio que quer sobreviver
+à próxima década."
+```
+
+**Elemento Adicional:** Mapa interativo com pontos que aparecem nas cidades onde empresas já usam o NXL. Pode ser simulado inicialmente com localidades reais de primeiros usuários.
+
+---
+
+### SEÇÃO 12 — PLANOS (CONVERSÃO DIRETA)
+
+**Narrativa:** Esta seção é a mais direta do site. Mas mesmo aqui, a linguagem precisa ser coerente com o tom do movimento. Não "escolha seu plano". Mas "escolha como você quer começar".
+
+**Objetivo:** Converter visitantes qualificados. Apresentar opções com clareza sem criar paralisia.
+
+**Layout:** Três cards de planos. Card central (recomendado) tem destaque visual. Abaixo dos cards: FAQ de objeções.
+
+**Título:** "Escolha como você quer começar sua jornada."
+
+**Cards de Planos:**
+
+```
+[PLANO STARTER] — Para autônomos e primeiros negócios
+"Comece a jornada AI First com o essencial."
+
+Inclui:
+• Diagnóstico de Maturidade AI First
+• Plano 30/60/90 personalizado
+• Acesso a 3 agentes (Nexus, 1 de negócio, 1 de execução)
+• 500 mensagens/mês
+• 2 pilotos simultâneos
+• Suporte via chat
+
+Preço: R$ [X]/mês
+[Começar Agora]
+
+
+[PLANO GROWTH — DESTAQUE] — Para PMEs em crescimento
+"O sistema completo para empresas que querem escalar."
+
+Inclui:
+• Tudo do Starter +
+• Acesso a todos os 9 agentes especialistas
+• Orquestração multiagente (squad mode)
+• 2.000 mensagens/mês
+• 5 pilotos simultâneos
+• Dashboard de maturidade e ROI
+• Integração com ferramentas externas (CRM, ERP)
+• Suporte prioritário
+
+Preço: R$ [X]/mês
+[Começar Agora — Mais Popular]
+
+
+[PLANO ENTERPRISE] — Para empresas com equipes
+"Transformação AI First para toda a organização."
+
+Inclui:
+• Tudo do Growth +
+• Múltiplos usuários e departamentos
+• Agentes customizados para o contexto da empresa
+• Governança e Trust Gates corporativos
+• Treinamento e onboarding de equipe
+• Gerente de sucesso dedicado
+• SLA garantido
+
+Preço: [Falar com especialista]
+[Agendar Conversa]
+```
+
+**FAQ de Objeções (accordeon abaixo dos planos):**
+```
+"Preciso saber de tecnologia para usar?"
+→ Não. O NXL foi construído especificamente para quem não é técnico.
+   Se você sabe usar o WhatsApp, sabe usar o NXL.
+
+"Quanto tempo até ver resultado?"
+→ Nossos clientes reportam primeiros resultados tangíveis em 2-4 semanas.
+   O diagnóstico e o primeiro piloto costumam ser ativados na primeira semana.
+
+"E se eu não quiser mais assinar?"
+→ Sem multa. Sem burocracia. Seus dados ficam disponíveis para exportação
+   por 30 dias após o cancelamento.
+
+"Funciona para qualquer setor?"
+→ Sim. Os agentes aprendem o contexto do seu negócio durante o onboarding.
+   Já temos casos em saúde, varejo, serviços, tecnologia, educação e mais.
+
+"Meus dados ficam seguros?"
+→ Seus dados são seus. O NXL opera com criptografia end-to-end,
+   não usa seus dados para treinar modelos de terceiros
+   e segue a LGPD integralmente.
+```
+
+---
+
+### SEÇÃO 13 — PRÉ-FOOTER / CTA FINAL
+
+**Narrativa:** O último momento de persuasão antes do footer. Deve recuperar o tom do manifesto e convidar à ação com urgência leve — não pressão de escassez artificial, mas urgência de oportunidade real.
+
+**Objetivo:** Converter os indecisos. Reativar quem scrollou sem agir.
+
+**Layout:** Full-width, fundo escuro, centered, poucos elementos. Grande impacto visual.
+
+**Copy:**
+```
+TÍTULO:
+"Sua concorrência já começou.
+Você também pode."
+
+SUBTÍTULO:
+"Comece sua jornada AI First hoje.
+O diagnóstico é gratuito. O plano é real.
+A transformação começa agora."
+
+CTA ÚNICO:
+[Iniciar Minha Jornada AI First — Grátis por 14 dias →]
+
+MICRO-COPY ABAIXO DO BOTÃO:
+"Sem cartão de crédito. Sem compromisso. Cancele quando quiser."
+```
+
+---
+
+### SEÇÃO 14 — FOOTER
+
+**Elementos:**
+
+```
+COLUNA 1 — Logo + Tagline
+Logo NXL AI First OS
+"O sistema operacional para empresas AI First."
+Links de redes sociais
+
+COLUNA 2 — O Produto
+- O que é o NXL
+- Como Funciona
+- Os Agentes
+- Planos e Preços
+- Casos de Uso
+
+COLUNA 3 — O Movimento
+- Manifesto AI First
+- Blog
+- Sobre Nós
+- Parceiros
+- Imprensa
+
+COLUNA 4 — Suporte
+- Documentação
+- Central de Ajuda
+- Status da Plataforma
+- Contato
+- Falar com Especialista
+
+LINHA FINAL:
+© 2026 NXL AI First OS. Todos os direitos reservados.
+Política de Privacidade · Termos de Uso · LGPD
+Feito no Norte do Brasil. Para o Brasil inteiro.
+```
+
+**Nota:** "Feito no Norte do Brasil. Para o Brasil inteiro." deve aparecer no footer de todas as páginas. É declaração de origem, não disclaimer.
+
+---
+
+## 5. PÁGINAS SECUNDÁRIAS — ESPECIFICAÇÃO
+
+### 5.1 /manifesto — O Manifesto AI First
+
+**Objetivo:** Versão expandida e compartilhável do manifesto. Deve funcionar como conteúdo autônomo — alguém pode compartilhar este link como "você precisa ler isso", sem que pareça propaganda.
+
+**Estrutura:**
+1. Título editorial (sem branding excessivo no topo)
+2. O Manifesto completo em 8-10 parágrafos
+3. Assinatura: "Assinado por quem acredita que IA é para todos"
+4. Campo para "Assinar o Manifesto" (captura de email + nome + cidade)
+5. Contador de signatários
+6. CTA secundário para o produto
+
+**Nota de Distribuição:** Esta página deve ser otimizada para compartilhamento direto. OG tags com imagem editorial forte. URL curta (nxl.ai/manifesto).
+
+---
+
+### 5.2 /agentes — O Squad Completo
+
+**Objetivo:** Apresentação aprofundada de cada agente. Esta é a página que convence quem está em dúvida sobre "o que os agentes realmente fazem".
+
+**Estrutura por Agente:**
+- Nome + cargo + foto/avatar
+- Missão em 1 frase
+- O que este agente entrega (lista de entregáveis concretos)
+- Exemplo de prompt real + resposta simulada
+- "Este agente é ideal para você se..." (qualificação por perfil)
+- CTA: "Conversar com [Nome]"
+
+---
+
+### 5.3 /jornada — Como Funciona em Detalhe
+
+**Objetivo:** Para quem quer entender o processo antes de se cadastrar. Deve parecer um guia, não um pitch.
+
+**Estrutura:**
+1. O que é a Jornada AI First (definição, não venda)
+2. As Fases da Jornada (Ki/Sho/Ten/Ketsu aplicados ao produto)
+3. Como o Diagnóstico Funciona
+4. Como o Plano 30/60/90 é Gerado
+5. Como os Pilotos São Ativados
+6. Como a Evolução é Medida
+7. O que Acontece no Fim da Jornada (spoiler: não tem fim)
+
+---
+
+### 5.4 /casos — Casos por Perfil
+
+**Objetivo:** Página de prova social expandida com histórias completas por setor/perfil.
+
+**Estrutura:**
+- Filtro por perfil: Autônomo / Empreendedor / PME / Gestor
+- Cada caso: contexto completo, desafio, processo com NXL, resultado com métricas
+- Quotes selecionados
+- CTA contextualizado por perfil
+
+---
+
+### 5.5 /sobre — O Movimento e a Equipe
+
+**Objetivo:** Contextualizar o propósito por trás do produto. Humanizar a empresa. Contar a história de origem.
+
+**Estrutura:**
+1. Por que o NXL foi criado (história de origem honesta)
+2. O Movimento AI First — o que vai além do produto
+3. Nossa Visão para o Brasil
+4. O Time (fundadores, com tom humano e não corporativo)
+5. Onde Estamos (Manaus como ponto de origem, Brasil como território)
+6. Imprensa / Menções
+
+---
+
+## 6. DIRETRIZES DE COPYWRITING
+
+### 6.1 Tom de Voz
+
+| Atributo | Como soa | Como NÃO soa |
+|---|---|---|
+| **Direto** | "Sua empresa vai usar IA." | "Bem-vindo à era digital..." |
+| **Respeitoso** | "Você já tentou." | "A maioria das pessoas erra..." |
+| **Urgente sem pressão** | "Sua concorrência já começou." | "OFERTA POR TEMPO LIMITADO!!!" |
+| **Técnico quando necessário** | "Agentes com memória cross-session" | Apenas quando o leitor é técnico |
+| **Regional sem clichê** | "Feito no Norte do Brasil." | "A força do Amazonas em cada linha de código" |
+
+### 6.2 Vocabulário Proprietário
+
+Estes termos devem ser usados com consistência em todo o site:
+
+| Termo NXL | Não usar |
+|---|---|
+| AI First | IA-enabled, com IA, digital |
+| Sistema Operacional | plataforma, ferramenta, software |
+| Agentes Especialistas | bots, chatbots, assistentes |
+| Jornada AI First | processo, onboarding, programa |
+| Diagnóstico de Maturidade | avaliação, questionário, formulário |
+| Orquestração Multiagente | integração, automação, workflow |
+| Pilotos | testes, MVPs, experimentos |
+
+### 6.3 Regras de Copywriting
+
+1. **Nunca começar seção com o nome do produto.** O leitor precisa estar convencido antes de ver o nome.
+2. **Cada headline deve funcionar standalone.** Se lido fora de contexto, deve fazer sentido e criar curiosidade.
+3. **Evitar adjetivos sem evidência.** "Poderoso", "revolucionário", "incrível" → substituir por especificidade.
+4. **Verbos de ação nas CTAs.** Não "Saiba mais". Mas "Começar minha jornada", "Ativar meu diagnóstico".
+5. **Segunda pessoa do singular.** "Você" e "sua empresa". Não "nossas soluções para empresas".
+6. **Números sempre que disponíveis.** "2,3x mais rápido" > "muito mais rápido".
+
+---
+
+## 7. DIRETRIZES DE DESIGN
+
+### 7.1 Sistema de Cores
+
+| Token | Hex | Uso |
+|---|---|---|
+| `--nxl-midnight` | `#0D0F14` | Fundo primário escuro |
+| `--nxl-ink` | `#1A1D24` | Fundo secundário |
+| `--nxl-amber` | `#F5C842` | Marca, destaque, energia |
+| `--nxl-flame` | `#F07A35` | CTA, ação, urgência |
+| `--nxl-forest` | `#1E4D3A` | Movimento, Amazônia, origem |
+| `--nxl-chalk` | `#F0EDE6` | Texto em fundo escuro |
+| `--nxl-muted` | `#7A7F8E` | Texto secundário, labels |
+| `--nxl-border` | `#252830` | Bordas, divisores |
+
+**Gradiente de Marca:** `linear-gradient(135deg, #F5C842 0%, #F07A35 100%)` — usado em CTAs primários, destaques e elementos de energia.
+
+### 7.2 Tipografia
+
+| Papel | Família | Peso | Uso |
+|---|---|---|---|
+| **Display** | Syne | 700–800 | Headlines principais, manifesto |
+| **Editorial** | DM Serif Display | 400 | Headlines secundárias, citações |
+| **Corpo** | Inter | 400–500 | Parágrafos, descrições |
+| **Dados/Labels** | JetBrains Mono | 400 | Métricas, código, tags técnicas |
+
+**Escala Tipográfica:**
+- Hero: 72px / 80px line-height (desktop) → 40px (mobile)
+- H2: 48px / 56px → 32px
+- H3: 32px / 40px → 24px
+- Body Large: 20px / 30px → 18px
+- Body: 16px / 24px
+- Caption: 13px / 18px
+
+### 7.3 Assinatura Visual Única
+
+O elemento visual mais memorável do site: **a rede neural de agentes** — um grafo animado no hero onde cada nó é um agente com nome e cor própria. Os nós se conectam e reconectam em tempo real, simbolizando orquestração. Velocidade lenta, fluida, não ansiosa. Como um sistema respirando.
+
+Este elemento aparece no hero (full-screen) e em versão reduzida no footer.
+
+### 7.4 Responsividade
+
+| Breakpoint | Comportamento |
+|---|---|
+| Mobile (< 640px) | Stack vertical. CTAs full-width. Manifesto em fonte menor mas com espaçamento generoso. |
+| Tablet (640–1024px) | Grid 2 colunas. Agentes em grid 3x3. |
+| Desktop (> 1024px) | Layout completo. Efeitos parallax nos elementos de background. |
+| Wide (> 1440px) | Max-width 1280px centrado. Sem stretching. |
+
+---
+
+## 8. SEO E PERFORMANCE
+
+### 8.1 Estrutura de Metadados
+
+```
+Página Principal:
+Title: NXL AI First OS — O Sistema Operacional para Empresas AI First
+Description: Transforme sua empresa em uma organização AI First com diagnóstico,
+agentes especialistas e execução acompanhada. Sem necessidade técnica.
+
+/manifesto:
+Title: Manifesto AI First — NXL
+Description: Acreditamos que toda empresa merece operar com IA.
+Leia o manifesto que está transformando como empresas adotam IA no Brasil.
+
+/agentes:
+Title: Conheça os Agentes Especialistas do NXL AI First OS
+Description: Nexus, Julia, Carlos, André e mais 5 agentes com missão,
+memória e entregáveis reais para o seu negócio.
+```
+
+### 8.2 Palavras-Chave Prioritárias
+
+**Primárias:** AI First, transformação digital PME, IA para empresas, sistema de IA, agentes de IA para negócios
+
+**Secundárias:** consultoria IA para empresas, plataforma IA empresarial, automação para empreendedores, IA sem saber programar, como implementar IA na empresa
+
+**Regionais:** IA para empresas Manaus, transformação digital Norte Brasil, tecnologia para PME Amazônia
+
+### 8.3 Performance Mínima
+
+| Métrica | Meta |
+|---|---|
+| LCP (Largest Contentful Paint) | < 2.5s |
+| CLS (Cumulative Layout Shift) | < 0.1 |
+| FID / INP | < 200ms |
+| Core Web Vitals | All Green |
+| Lighthouse Score | ≥ 90 |
+
+---
+
+## 9. INTEGRAÇÕES E ANALYTICS
+
+### 9.1 Rastreamento
+
+- **Google Analytics 4:** Eventos customizados para cada seção principal scrolled + CTAs clicados.
+- **Hotjar / Microsoft Clarity:** Heatmaps e gravações para otimização contínua.
+- **UTM padrão:** Todos os links internos e externos com UTM estruturado.
+
+### 9.2 Eventos Customizados Prioritários
+
+```
+manifesto_lido (scroll depth ≥ 80% na seção manifesto)
+cta_hero_clicked
+cta_planos_clicked
+agente_card_hover (hover ≥ 3s em card de agente)
+faq_expanded (abertura de qualquer FAQ)
+manifesto_page_sign (envio de email no /manifesto)
+trial_started (conclusão do cadastro em /comecar)
+```
+
+### 9.3 A/B Tests Prioritários (Fase 1)
+
+| Variável | Variante A | Variante B |
+|---|---|---|
+| Headline Hero | "Sua empresa vai usar IA. A questão é quem vai primeiro." | "Sua empresa já deveria ser AI First." |
+| CTA Principal | "Começar Minha Jornada AI First" | "Ativar Meu Diagnóstico Gratuito" |
+| Seção Agentes | Grid com todos os 9 | Destaque de 3 + "ver todos" |
+
+---
+
+## 10. FASES DE IMPLEMENTAÇÃO
+
+### Fase 1 — MVP do Site (3 semanas)
+- Página principal completa (todas as 14 seções)
+- /planos funcional com link para /comecar
+- /comecar com formulário de cadastro integrado à API
+- SEO básico e analytics configurados
+
+### Fase 2 — Conteúdo Expandido (semanas 4–6)
+- /manifesto com formulário de adesão
+- /agentes com apresentação individual
+- /jornada com detalhe do processo
+- Blog (primeiras 3 publicações)
+
+### Fase 3 — Otimização e Movimento (semanas 7–10)
+- /casos com histórias reais de clientes
+- /sobre completo
+- A/B tests ativos
+- Mapa de presença regional
+- Integração com CRM/pipeline de vendas
+
+---
+
+## 11. CHECKLIST PRÉ-LANÇAMENTO
+
+```
+□ Todas as seções da página principal revisadas por não-técnico
+□ Copy validada por pelo menos 3 pessoas do público-alvo
+□ CTAs testados em mobile (toque em área correta)
+□ Formulário de cadastro testado end-to-end
+□ Analytics e eventos configurados e validados
+□ Meta tags e OG tags de todas as páginas
+□ LGPD: política de privacidade, banner de cookies
+□ Velocidade < 3s no 4G (mobile)
+□ Textos alternativos em todas as imagens
+□ Fontes carregando via CDN (não Google Fonts puro)
+□ Links de footer funcionando
+□ Redirecionamentos www → sem www (ou vice-versa)
+□ SSL ativo
+□ Sitemap.xml gerado e enviado ao Search Console
+□ Manifesto compartilhável com OG image correta
+□ "Feito no Norte do Brasil" visível no footer
+```
+
+---
